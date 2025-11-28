@@ -1,0 +1,47 @@
+digraph "menuInteractivo"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="LR";
+  Node1 [label="menuInteractivo",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="AgendaEventos::anadirEvento",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a51549b323331e785fd373c8ea40a3fa3",tooltip="Añade un nuevo evento a la agenda."];
+  Node2 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="Evento::esValido",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classEvento.html#a222b1018226512d42ae52983ed958c19",tooltip="Comprueba si es valido."];
+  Node2 -> Node4 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="AgendaEventos::redimensionar",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a2e64703f6035893ff16329f0bf139b72",tooltip=" "];
+  Node2 -> Node5 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="AgendaEventos::solapamiento",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a4d5ef924e18550e51ea965d6c5fc7b82",tooltip="Comprueba si un evento se solapa con alguno de la agenda."];
+  Node1 -> Node6 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="AgendaEventos::buscarDia",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a0a28f96ea113bb74d295609c8abe269a",tooltip="Cuenta eventos de un día específico."];
+  Node1 -> Node7 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node7 [label="AgendaEventos::buscarNombre",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a16bb6c7ca80109e4a23290dcf13a302b",tooltip="Busca eventos que contengan una subcadena en el nombre."];
+  Node1 -> Node8 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 [label="AgendaEventos::cargarFichero",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#ab90fb7c04348e6d10625faf3c5040343",tooltip="Carga un archivo de texto."];
+  Node8 -> Node2 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node1 -> Node9 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node9 [label="AgendaEventos::eliminarNombre",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a9897ff00864aa7cef35a071f2d3b1716",tooltip="Elimina un evento por nombre."];
+  Node1 -> Node3 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node1 -> Node10 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node10 [label="AgendaEventos::franjasLibres",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a27c37e6ee4bc1d506e2641d9c8f1cf3c",tooltip="Muestra las franjas horarias libres de un día."];
+  Node10 -> Node11 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node11 [label="Evento::fin",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classEvento.html#a6bfae6857649b610e01013b996c7aefd",tooltip=" "];
+  Node10 -> Node12 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node12 [label="Evento::inicio",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classEvento.html#a478f2df5cd0843e4ae8f8ebdf9a0dd88",tooltip=" "];
+  Node1 -> Node13 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node13 [label="AgendaEventos::mostrarOrdenadosDia",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#ab9aeee656062fd7e9945afa453bb2372",tooltip="Muestra eventos ordenados por día y hora de inicio."];
+  Node13 -> Node14 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node14 [label="compararEventos",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$agendaeventos_8cpp.html#a6b5429fdcbfec2253dd8397c4404cdd7",tooltip=" "];
+  Node14 -> Node15 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node15 [label="Evento::dia",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classEvento.html#af53223ddb4148efcbc0153bd465ffc9d",tooltip=" "];
+  Node14 -> Node11 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node14 -> Node12 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node13 -> Node16 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node16 [label="Evento::mostrar",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classEvento.html#a7a353513d5faee561a0e12c933eaffe7",tooltip="Muestar un evento."];
+  Node1 -> Node17 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node17 [label="AgendaEventos::mostrarTodos",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classAgendaEventos.html#a08417390b560f2a3c022d8ff227e416e",tooltip="Muestra todos los eventos de la agenda."];
+  Node1 -> Node18 [color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node18 [label="pausa",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$main_8cpp.html#ad3befffba77b3954d6bbea4d22afc517",tooltip=" "];
+}
